@@ -1,0 +1,23 @@
+.app-container{padding:24px;max-width:1200px;margin:0 auto}
+.app-title{font-size:28px;margin:0 0 16px;font-weight:700;letter-spacing:.3px}
+.main-content{display:flex;gap:20px;align-items:flex-start}
+.petri-net-container{background:#0b1220;border:1px solid #1f2a44;border-radius:20px;padding:12px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.control-panel{display:flex;flex-direction:column;gap:16px;min-width:360px}
+.panel{background:#0b1220;border:1px solid #1f2a44;border-radius:20px;padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.panel h2,.panel h3{margin:0 0 12px}
+.primary{background:#2563eb;color:white}
+.secondary{background:#334155;color:#e2e8f0}
+.btn{padding:10px 12px;border-radius:12px}
+.grid{display:grid;gap:10px}
+.grid-2{grid-template-columns:1fr 1fr}
+.badge{display:inline-block;padding:4px 8px;border-radius:999px;background:#1e293b;color:#cbd5e1;font-size:12px}
+.legend-list{margin:0;padding-left:16px}
+.legend-list li{margin:6px 0}
+.tag{font-size:12px;opacity:.8}
+.table-wrap{overflow:auto;max-height:280px;border-radius:12px;border:1px solid #1f2a44}
+.table-wrap table{border-collapse:collapse}
+.table-wrap thead{position:sticky;top:0;background:#0f172a}
+.enabled{background:#16a34a}
+.disabled{background:#475569}
+.kpi{display:flex;gap:10px;flex-wrap:wrap}
+.kpi .pill{background:#0f172a;border:1px solid #1f2a44;border-radius:999px;padding:6px 10px}
